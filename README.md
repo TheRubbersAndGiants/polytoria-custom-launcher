@@ -1,2 +1,2 @@
 # polytoria-custom-launcher
-its what the title describes
+its a launcher for polytoria that opens polytoria without needing a browser
